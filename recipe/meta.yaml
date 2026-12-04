@@ -1,5 +1,5 @@
 {% set name = "opentelemetry-instrumentation-psycopg2" %}
-{% set version = "0.66b2" %}
+{% set version = "0.66b3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/opentelemetry_instrumentation_psycopg2-{{ version }}.tar.gz
-  sha256: 3f27a6e7c5688a691d2c6d3be3f93c39c0877b9819d035403019cd61767a1bd1
+  sha256: 7352f849788a11951ea6115b6dcdb07751f97210809974d394e2b9456ebe6bf2
 
 build:
   noarch: python
@@ -22,8 +22,9 @@ requirements:
   run:
     - python >={{ python_min }}
     - opentelemetry-api ~=1.12
-    - opentelemetry-instrumentation ==0.66b2
-    - opentelemetry-instrumentation-dbapi ==0.66b2
+    - opentelemetry-instrumentation ==0.66b3
+    - opentelemetry-instrumentation-dbapi ==0.66b3
+    # - psycopg2 >=2.7.3.1
     # - psycopg2 >=2.7.3.1
     # - psycopg2 >=2.7.3.1
     # - psycopg2 >=2.7.3.1
